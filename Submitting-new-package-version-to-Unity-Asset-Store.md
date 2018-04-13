@@ -17,4 +17,5 @@ Next, publish the package in the [Unity Asset Store](https://unity3d.com/asset-s
 6. There will be a menu at the top of Unity's window: `Asset Store Tools > Package Upload`.
 7. A modal window will appear, `Please Select Main Assets`.
     **Note**: if you have problems packaging because Unity complains of some extensions, remove the blender files (these are usually the extensions causing the failure) and pack again. Don't forget to restore the files after packaging.
-8. Submit for review.
+8. Ensure you select every file (except the `.blend` files) in the `Assets > WebGLTemplates` and `Assets > WebVR`.
+9. Under `Upload package`, and click the `Upload` button.
