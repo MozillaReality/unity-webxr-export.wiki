@@ -7,7 +7,7 @@
 5. Find the tag on the [Releases page](https://github.com/mozilla/unity-webvr-export/releases), updating it with the release notes.
 
 Next, publish the package in the [Unity Asset Store](https://unity3d.com/asset-store/). (Read [Unity's instructions](https://unity3d.com/asset-store/sell-assets) for details.)
-1. [Log in](https://publisher.assetstore.unity3d.com/) with your account tied to the [_WebVR Assets_ package](https://assetstore.unity.com/packages/templates/systems/webvr-assets-109152). (If you do not have access, reach out to `@cvan` on [Slack](https://webvr.slack.com/messages/)).
+1. [Log in](https://publisher.assetstore.unity3d.com/packages.html) with your account tied to the [_WebVR Assets_ package](https://assetstore.unity.com/packages/templates/systems/webvr-assets-109152). (If you do not have access, reach out to `@cvan` on [Slack](https://webvr.slack.com/messages/)).
 2. You need to create a draft.
 3. Tag with the new version and update all the metadata and related texts.
 
